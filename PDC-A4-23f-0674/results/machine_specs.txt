@@ -1,0 +1,4 @@
+OS: Linux-6.6.159+-x86_64-with-glibc2.39
+CPU model: x86_64
+Logical CPU threads: 2
+RAM: 12.7 GiB
